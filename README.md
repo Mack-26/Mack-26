@@ -10,8 +10,6 @@ AI Engineer and ML researcher — MS in Electrical and Computer Engineering (Mac
 
 **Research Assistant, Ziyou Song Lab — University of Michigan** — Oct 2025 – Jan 2026 (4 mos)
 
-**Adaptive MAPPO** — multi-agent RL algorithm that dynamically balances centralized and decentralized value estimates. Evaluated across 72 experiments: a 21% late-training performance drop vs. 71% for the baseline. [Paper](https://github.com/Mack-26/RLProject/blob/main/EECS567_Phase2%20(2).pdf) · [Code](https://github.com/Mack-26/RLProject/tree/main/adaptive-mappo)
-
 ## Side projects
 
 ### [w4serve](https://github.com/Mack-26/w4serve) — LLM inference and serving

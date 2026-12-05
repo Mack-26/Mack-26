@@ -14,23 +14,26 @@ AI Engineer and ML researcher — MS in Electrical and Computer Engineering (Mac
 
 ## Side projects
 
-### [RLProject](https://github.com/Mack-26/RLProject)
-Two RL efforts in one repo: **Adaptive MAPPO**, a multi-agent RL algorithm that dynamically balances centralized/decentralized value estimates, and a reproduction of Table 4 from *"Multistep Quasimetric Learning for Scalable Goal-Conditioned RL"* (ICLR 2026), for ECE 567. Trained on the Great Lakes HPC cluster.
+### [w4serve](https://github.com/Mack-26/w4serve) — LLM inference and serving
+INT4 (W4A16) quantization for vLLM, built from the quantizer up: an AWQ quantizer, Triton GEMV/GEMM kernels with fused dequantization, a vLLM plugin that runs under CUDA graphs, and a cache-aware router over several vLLM replicas. On H100 with Qwen3-8B: perplexity 10.03 vs 10.19 for the official AWQ checkpoint, 1.41x faster batch-1 generation than bf16, and prefix-cache hit rate up from 51% to 69–77% with the router.
 
-### [CLEF2026](https://github.com/Mack-26/CLEF2026)
-Object detection pipeline (YOLOv8, COCO-style mAP evaluation) built for the FathomNet 2026 challenge at CLEF 2026 — includes data handling, training configs, and SLURM jobs for training on the Great Lakes HPC cluster.
+### [fused-training-kernels](https://github.com/Mack-26/fused-training-kernels) — GPU kernels for LLM training
+Triton and CUDA C++ forward/backward kernels for RMSNorm, SwiGLU, RoPE and a fused linear + cross-entropy, benchmarked on H100 against eager PyTorch, `torch.compile` and Liger-Kernel. RMSNorm fwd+bwd is 1.42x faster than `torch.compile`; end to end, 1.37x the training throughput of eager with 46% less memory.
 
-### [Job Application Agent](https://github.com/Mack-26/application_automation)
-A human-in-the-loop system that automates job applications: AI-powered form filling, ATS detection (Greenhouse, Lever, Workday, Ashby, iCIMS), resume upload, and application tracking — with checkpoints for login/CAPTCHA so it stays compliant.
+### [CaseGraph](https://github.com/Mack-26/casegraph) — AI investigation copilot
+An investigation copilot for forensic accountants: a cited evidence graph you can question in plain English, running on self-hosted open-weight models.
 
-### [LearnPool](https://github.com/Mack-26/learnpool)
-AI-powered classroom Q&A platform. Students ask questions and get answers grounded in actual course materials; professors get visibility into what's being asked. Built with Postgres + pgvector for retrieval.
+### [RLProject](https://github.com/Mack-26/RLProject) — reinforcement learning
+**Adaptive MAPPO**, a multi-agent RL algorithm with a learned blend of centralized and local critics (72 runs on PettingZoo/VMAS), and a reproduction of *Multistep Quasimetric Learning for Scalable Goal-Conditioned RL* (ICLR 2026), for ECE 567.
 
-### [HRMS App](https://github.com/Mack-26/hrms-app)
-Flutter-based HR management system with a documented clean-code architecture, built to be easy for new contributors to onboard into.
+### [SO-101 arm](https://github.com/Mack-26/so101) — robot learning
+A 6-DOF SO-101 arm with leader-follower teleoperation and an ACT imitation-learning policy trained with LeRobot: 50 demonstrations, 7/10 successful pick-and-place.
 
-### [Gmail Analytics Dashboard](https://github.com/Mack-26/PracticeRepo)
-Full-stack web app that connects to Gmail via OAuth2 and surfaces analytics — top senders, time distribution, email volume trends.
+### [LearnPool](https://github.com/Mack-26/learnpool) — RAG product
+AI classroom Q&A where answers come from the course's own materials with page-level citations. React + TypeScript, FastAPI, PostgreSQL/pgvector, deployed on Azure.
+
+### [HRMS App](https://github.com/Mack-26/hrms-app) — mobile app
+Flutter HR app for field staff (selfie attendance with location, leave, travel, expenses), shipped to iOS and Android; Clean Architecture, offline-first.
 
 ## Education
 - **University of Michigan — Ann Arbor** — MS, Electrical and Computer Engineering (Machine Learning & Signal Processing), Aug 2025 – May 2027

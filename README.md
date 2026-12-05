@@ -44,13 +44,6 @@ Flutter HR app for field staff (selfie attendance with location, leave, travel, 
 
 ML/AI: Reinforcement Learning · Hugging Face · vLLM · OpenAI SDK · LangGraph · RAG · Vision-Language Models · Inference-Time Optimization · Knowledge Graphs (RDF/OWL)
 
-## GitHub stats
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mack-26&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Manan's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mack-26&layout=compact&theme=default&hide_border=true" alt="Top languages" />
-</p>
-<img src="https://streak-stats.demolab.com/?user=Mack-26&theme=default&hide_border=true" alt="GitHub streak stats" />
-
 ## Contact
 aromanan@umich.edu · [LinkedIn](https://www.linkedin.com/in/mananarora2611/)
 
